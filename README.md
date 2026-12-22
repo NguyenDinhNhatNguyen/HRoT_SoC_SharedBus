@@ -1,4 +1,18 @@
-# HRoT_SoC
+# HRoT_SoC_SharedBus
+
+Shared-bus variant of [HRoT_SoC](https://github.com/NguyenDinhNhatNguyen/HRoT_SoC), starting from its tag `do-an-2-final` with the full history.
+
+**Status: no RTL change yet.** Everything below this section describes the baseline.
+
+Planned differences (not implemented):
+
+- One bus for both cores, instead of two separate buses.
+- User mode and PMP in the core, replacing the Firewall. The baseline core has machine mode only.
+- A comparison with the baseline in area, power and security level. Isolation by privilege mode is weaker than physically separate buses, and the comparison will say so.
+
+---
+
+## Baseline
 
 Asymmetric dual-core RISC-V SoC with physical isolation and secure boot (Hardware Root of Trust & Secure Boot).
 Two separate zones: the **Secure** zone (Secure core, Secure ROM, Secure RAM, SHA-256, WDT, debug UART) holds the keys and decides
